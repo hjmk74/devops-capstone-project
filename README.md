@@ -1,3 +1,8 @@
+# devops-capstone-project
+
+A Python Flask-based Customer Accounts microservice project.
+This project focuses on developing RESTful APIs, test-driven development,
+continuous integration, security, containerization, and Kubernetes deployment.
 # DevOps Capstone Template
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
